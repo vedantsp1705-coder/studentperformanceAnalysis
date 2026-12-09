@@ -9,3 +9,8 @@ This system is used to analyse student performance.
 - Student Data Management
 - Marks Analysis
 - Performance Tracking
+
+## Technologies Used
+- Git
+- GitHub
+- CSV
